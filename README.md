@@ -35,14 +35,75 @@
 
 ## Technical Skills
 
-| Domain | Technologies |
-|:--|:--|
-| **Game Development** | ![Unity](https://img.shields.io/badge/Unity-1F2937?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white) |
-| **XR / VR** | ![Meta Quest](https://img.shields.io/badge/Meta%20Quest-0467DF?style=flat-square&logo=meta&logoColor=white) ![XR Testing](https://img.shields.io/badge/XR%20Testing-7C3AED?style=flat-square) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| **Design** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) |
-| **Tools & Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) |
+<table width="100%">
+  <tr>
+    <th align="left" width="22%">Domain</th>
+    <th align="left" colspan="2">Technologies</th>
+  </tr>
+  <tr>
+    <td><b>Game Development</b></td>
+    <td colspan="2">
+      <img src="https://img.shields.io/badge/Unity-1F2937?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>XR / VR</b></td>
+    <td colspan="2">
+      <img src="https://img.shields.io/badge/Meta%20Quest-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Quest"/>
+      <img src="https://img.shields.io/badge/XR%20Testing-7C3AED?style=flat-square" alt="XR Testing"/>
+    </td>
+  </tr>
+  <tr>
+    <td rowspan="5" valign="middle"><b>Full Stack</b></td>
+    <td width="22%"><b>Language</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>DB</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+      <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Atlas"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Version Control</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+      <img src="https://img.shields.io/badge/Plastic%20SCM-F59E0B?style=flat-square" alt="Plastic SCM"/>
+      <img src="https://img.shields.io/badge/Perforce-404040?style=flat-square&logo=perforce&logoColor=white" alt="Perforce"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>AI Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square" alt="Antigravity"/>
+      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
+      <img src="https://img.shields.io/badge/Manus%20AI-111827?style=flat-square" alt="Manus AI"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Code Editor</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+      <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Design</b></td>
+    <td colspan="2">
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+      <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -138,7 +199,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Bharath--serman-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharath-serman)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-serman-r-7999b8262)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bharathserman@gmail.com)
 
 </div>
