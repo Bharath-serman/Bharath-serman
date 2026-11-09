@@ -6,8 +6,8 @@
 
 ![Unity](https://img.shields.io/badge/Unity-1F2937?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![XR](https://img.shields.io/badge/XR%20Testing-7C3AED?style=flat-square&logo=oculus&logoColor=white)
-![Full Stack](https://img.shields.io/badge/Full--Stack-0EA5E9?style=flat-square&logo=react&logoColor=white)
+![XR](https://img.shields.io/badge/XR%20Game%20Testing-7C3AED?style=flat-square&logo=oculus&logoColor=white)
+![Full Stack](https://img.shields.io/badge/AI--Assisted--Full--Stack-0EA5E9?style=flat-square&logo=react&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-F59E0B?style=flat-square)
 
 </div>
