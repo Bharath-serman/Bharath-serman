@@ -200,9 +200,9 @@
 ## Contact
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Bharath--serman-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharath-serman)
+  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-serman-r-7999b8262)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bharathserman@gmail.com)
+[![Duolingo](https://img.shields.io/badge/Duolingo-Follow-58CC02?style=for-the-badge&logo=duolingo&logoColor=white)](YOUR_DUOLINGO_PROFILE_URL)
 
 </div>
